@@ -37,7 +37,11 @@ I build ground-up ERP systems, real-time AI voice agents and multi-agent AI pipe
 
  ![GoogleCloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white) ![aws](https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white) ![githubAction](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white) ![cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
 
-**Also working with:** Google ADK, LangChain, multi-agent orchestration, RAG, OCR & document ingestion, Asterisk IP PBX, SIP, AudioSocket, Redis, Apache Kafka, Terraform, Three.js / WebGL, GSAP.
+![Google ADK](https://img.shields.io/badge/Google_ADK-4285F4?style=for-the-badge&logo=google&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![Multi-Agent Orchestration](https://img.shields.io/badge/Multi--Agent_Orchestration-6E56CF?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-0E7490?style=for-the-badge) ![OCR](https://img.shields.io/badge/OCR_&_Document_Ingestion-B45309?style=for-the-badge)
+
+![Asterisk IP PBX](https://img.shields.io/badge/Asterisk_IP_PBX-F97316?style=for-the-badge) ![SIP](https://img.shields.io/badge/SIP_Protocol-334155?style=for-the-badge) ![AudioSocket](https://img.shields.io/badge/AudioSocket-0F766E?style=for-the-badge)
+
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
 
 ## 📊 GitHub Activity
 
