@@ -1,8 +1,8 @@
 # Hi, I'm Rafiul Awal Rafi (rafi0x)
 
-#### ERP, AI Voice Agent & Automation Engineer, based in Dhaka, Bangladesh, building remotely.
+#### I build ERP systems, AI voice agents and business automation. Based in Dhaka, Bangladesh, working remotely.
 
-I build ground-up ERPs, low-latency voice agents, multi-agent AI pipelines and business process automation. I'm an ERP specialist and AI automation engineer: I learn how your team really works, then build the ERP system, AI voice agent or automation that fits it.
+I build ground-up ERP systems, real-time AI voice agents and multi-agent AI pipelines that automate how businesses run. I learn how your team really works, then build the system that fits it, whether that is an ERP, a voice agent, or an automated workflow.
 
 - **5+ years** shipping production software
 - **7 companies**, teams across **5 countries**
