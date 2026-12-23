@@ -1,4 +1,4 @@
-# Hi, I'm Rafiul Awal Rafi
+# Hi, I'm Rafi
 
 #### A Software Developer. Also, passionate about technologies and love to learn new things.
 
