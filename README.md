@@ -1,21 +1,16 @@
 # Hi, I'm Rafiul Awal Rafi
 
-#### I build ERP systems, AI voice agents and business automation. Based in Dhaka, Bangladesh, working remotely.
-
-I build ground-up ERP systems, real-time AI voice agents and multi-agent AI pipelines that automate how businesses run. I learn how your team really works, then build the system that fits it, whether that is an ERP, a voice agent, or an automated workflow.
-
-- **5+ years** shipping production software
-- **7 companies**, teams across **5 countries**
-- 🌐 Portfolio: **[rafi0x.me](https://rafi0x.me)**
-
 #### A Software Developer. Also, passionate about technologies and love to learn new things.
+
+
+
 
 ## 🛠 What I Build
 
-- **Custom ERP development**: ground-up ERP systems covering inventory and warehouse, finance, sales, HR, payroll, audit trail and biometric attendance, designed around how your team already works.
-- **AI automation engineering**: AI evaluation and document pipelines, multi-agent orchestration, queues with retries, and integrations that remove manual admin work.
-- **AI voice agent development**: real-time AI voice agents for phone calls, Asterisk IP PBX, SIP and AudioSocket telephony connected to speech-to-text, an LLM and text-to-speech, with two-way audio transcoding.
-- **AI systems inside your product**: RAG, AI agents, OCR document ingestion, voice tutoring and automated grading, served through FastAPI or NestJS APIs.
+- **ERP systems**: domain modelling, transactional integrity, auditability, operational workflows.
+- **AI platforms**: async evaluation, document intelligence, multi-agent orchestration.
+- **Voice infrastructure**: low-latency telephony, streaming audio, SIP integration.
+- **Applied AI**: retrieval, OCR, grading and tutoring systems in production.
 
 ## ⚡ Tech Stacks
 
@@ -48,7 +43,6 @@ I build ground-up ERP systems, real-time AI voice agents and multi-agent AI pipe
 <img src="https://github-readme-streak-stats.herokuapp.com?user=rafi0x&theme=darcula&background=000000" align="center"/>
 
 ## 📫 Ping Me on
-[![Portfolio](https://img.shields.io/badge/rafi0x.me-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rafi0x.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://in.linkedin.com/in/rafi0x)
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://facebook.com/rafiul.awal.rafi)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rafiulawal.r@gmail.com)
